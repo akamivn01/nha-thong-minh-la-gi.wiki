@@ -1,0 +1,1 @@
+![Trung tâm điều khiển giọng nói Alexa](https://akami.vn/wp-content/uploads/2018/07/dieu-khien-thiet-b-bang-giong-noi-akami.jpg)
